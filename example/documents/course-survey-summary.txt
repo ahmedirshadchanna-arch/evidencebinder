@@ -1,0 +1,3 @@
+FICTIONAL EXAMPLE
+End of term student survey: summary of feedback on courses.
+Students asked for faster return of assignments. Action: feedback is now due within two weeks.

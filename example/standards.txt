@@ -1,0 +1,6 @@
+# FICTIONAL standards for trying the tool. Replace with your own list.
+1.1: Programme learning outcomes are published and reviewed | outcomes, curriculum
+1.2: Student feedback on courses is collected and acted upon | survey, feedback
+2.1: Teaching staff receive professional development | training, workshop
+3.1: Laboratory safety procedures are in place | safety, fire, laboratory
+4.1: Graduate employment is tracked | alumni, employer, employment
